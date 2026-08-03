@@ -19,7 +19,7 @@ aliases:
 - [real-app-backend-main](../../real-app-backend-main/) — Express API, Prisma schema, middleware, controllers, and tests.
 - [real-app-frontend-main](../../real-app-frontend-main/) — React SPA, Redux slices, UI views, and routing.
 - [docs](../) — canonical documentation hierarchy for architecture, operations, guides, legal references, and the client handover pack.
-- [workflow](../../workflow/) and [workflows](../../workflows/) — operational and workflow documentation.
+- [workflows](../workflows/) — operational and workflow documentation.
 - [terms&all](../../terms&all/) — canonical legal source documents in DOCX format plus verification notes.
 
 ## Verified implementation notes

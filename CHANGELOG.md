@@ -2,6 +2,59 @@
 
 ## 2207
 
+### 2132
+
+| Field      | Value                                   |
+| ---------- | --------------------------------------- |
+| Author     | Tea                                     |
+| Identifier | 2132                                    |
+| Date       | 2207                                    |
+| Year       | 26                                      |
+| Type       | Fix                                     |
+| Status     | ✅ Verified                              |
+| Validation | Passed                                  |
+| Scope      | S3 Browser Uploads                      |
+
+#### Summary
+Fixed browser S3 uploads returning HTTP 403 by preventing presigned PUT URLs from binding non-empty files to the SDK's empty-body CRC32 checksum.
+
+#### Files Changed
+
+| Action   | File                                                     |
+| -------- | -------------------------------------------------------- |
+| Modified | real-app-backend-main/controllers/uploadController.js   |
+| Created  | real-app-backend-main/tests/uploadController.test.js     |
+| Modified | docs/reference/REPOSITORY_GUIDE.md                       |
+| Modified | docs/CHANGELOG.md                                        |
+
+#### Detailed Changes
+
+| Category      | Description |
+| ------------- | ----------- |
+| Fix           | Configured the S3 client to calculate request checksums only when required so browser PUT presigns omit the empty-body CRC32 query parameters rejected for image payloads. |
+| Test          | Added a real presign regression test covering checksum omission, 60-second expiry, and avatar object-key generation. |
+| Documentation | Repaired stale repository-guide links to use the canonical workflows documentation path. |
+| Validation    | Passed the focused upload test, all 152 backend unit tests, JavaScript syntax checks, diff checks, and repository file/reference/link/artifact searches. |
+
+#### Repository Validation
+
+| Check                  | Result |
+| ---------------------- | ------ |
+| Required files exist   | ✅      |
+| References updated     | ✅      |
+| Obsolete files removed | N/A    |
+| Duplicate files        | None   |
+| TODO/FIXME search      | 1 source TODO found |
+| Validation rerun       | Passed |
+
+#### Git
+
+| Field          | Value              |
+| -------------- | ------------------ |
+| Branch         | awsfullmig         |
+| Commit(s)      | 6e393a4            |
+| Generated From | git diff + git log |
+
 ### 1242
 
 | Field      | Value                                   |
